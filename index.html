@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-content">
+      <h1>Responsive Image Gallery</h1>
+      <p>Filter categories, open images in a lightbox, and navigate with keyboard support.</p>
+    </div>
+  </header>
+
+  <section class="controls">
+    <nav class="filter-nav" aria-label="Category filter">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="nature">Nature</button>
+      <button class="filter-btn" data-category="city">City</button>
+      <button class="filter-btn" data-category="people">People</button>
+    </nav>
+    <button id="styleToggle" class="style-toggle">Toggle Grayscale</button>
+  </section>
+
+  <main>
+    <section class="gallery" aria-label="Image gallery">
+      <figure data-category="nature" data-full-src="https://picsum.photos/1200/800?random=101" data-caption="Forest sunrise over the lake">
+        <img src="https://picsum.photos/400/300?random=101" alt="Forest sunrise" loading="lazy" />
+        <figcaption>Forest sunrise</figcaption>
+      </figure>
+      <figure data-category="city" data-full-src="https://picsum.photos/1200/800?random=102" data-caption="City skyline at dusk">
+        <img src="https://picsum.photos/400/300?random=102" alt="City skyline" loading="lazy" />
+        <figcaption>City skyline</figcaption>
+      </figure>
+      <figure data-category="people" data-full-src="https://picsum.photos/1200/800?random=103" data-caption="Portrait of a traveler">
+        <img src="https://picsum.photos/400/300?random=103" alt="Portrait of a traveler" loading="lazy" />
+        <figcaption>Traveler portrait</figcaption>
+      </figure>
+      <figure data-category="nature" data-full-src="https://picsum.photos/1200/800?random=104" data-caption="Mountain reflections in the water">
+        <img src="https://picsum.photos/400/300?random=104" alt="Mountain reflections" loading="lazy" />
+        <figcaption>Mountain reflections</figcaption>
+      </figure>
+      <figure data-category="city" data-full-src="https://picsum.photos/1200/800?random=105" data-caption="Night streets with bright lights">
+        <img src="https://picsum.photos/400/300?random=105" alt="Night city streets" loading="lazy" />
+        <figcaption>Night city streets</figcaption>
+      </figure>
+      <figure data-category="people" data-full-src="https://picsum.photos/1200/800?random=106" data-caption="Smiling face in profile">
+        <img src="https://picsum.photos/400/300?random=106" alt="Smiling face" loading="lazy" />
+        <figcaption>Smiling face</figcaption>
+      </figure>
+      <figure data-category="nature" data-full-src="https://picsum.photos/1200/800?random=107" data-caption="Wildflower meadow with blue sky">
+        <img src="https://picsum.photos/400/300?random=107" alt="Wildflower meadow" loading="lazy" />
+        <figcaption>Wildflower meadow</figcaption>
+      </figure>
+      <figure data-category="city" data-full-src="https://picsum.photos/1200/800?random=108" data-caption="Modern architecture in the urban core">
+        <img src="https://picsum.photos/400/300?random=108" alt="Urban architecture" loading="lazy" />
+        <figcaption>Urban architecture</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <div class="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-label="Image lightbox">
+      <button class="lightbox-close" aria-label="Close lightbox">×</button>
+      <img class="lightbox-image" src="#" alt="Expanded gallery item" />
+      <p class="lightbox-caption"></p>
+      <button class="lightbox-nav prev" aria-label="Previous image">‹</button>
+      <button class="lightbox-nav next" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

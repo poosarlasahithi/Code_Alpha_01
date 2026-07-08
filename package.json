@@ -1,0 +1,12 @@
+{
+  "name": "gallery-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive JavaScript image gallery with lightbox",
+  "scripts": {
+    "dev": "npx http-server . -p 8080"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
