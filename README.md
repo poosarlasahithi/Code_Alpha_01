@@ -58,7 +58,8 @@ Code_Alpha_01/
 ## 👨‍💻 Author
 ## Screenshot
 
-![Project Screenshot](screenshot.png)
+![Project Screenshot](<img width="1893" height="1015" alt="Screenshot 2026-07-08 204417" src="https://github.com/user-attachments/assets/57c4d521-88fb-4c81-b94d-b91ad414820e" />
+)
 
 **POOSARLA SAHITHI**
 
