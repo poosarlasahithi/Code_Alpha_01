@@ -56,9 +56,12 @@ Code_Alpha_01/
 ---
 
 ## 👨‍💻 Author
+## Screenshot
 
-**SAHITHI POOSARLA**
+![Project Screenshot](screenshot.png)
+
+**POOSARLA SAHITHI**
 
 Email: [poosarlasahithi@gmail.com](mailto:poosarlasahithi@gmail.com)
 
-Location: , Andhra Pradesh, India
+Location: Hyderabad, Telangana, India
