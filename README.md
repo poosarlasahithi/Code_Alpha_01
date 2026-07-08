@@ -57,8 +57,8 @@ Code_Alpha_01/
 
 ## 👨‍💻 Author
 
-**Duvvuru Pramod Kumar**
+**SAHITHI POOSARLA**
 
-Email: [dpramodkumar255@gmail.com](mailto:dpramodkumar255@gmail.com)
+Email: [poosarlasahithi@gmail.com](mailto:poosarlasahithi@gmail.com)
 
-Location: Nayudupet, Andhra Pradesh, India
+Location: , Andhra Pradesh, India
